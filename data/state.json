@@ -1,6 +1,16 @@
 {
  "items": [
   {
+   "location": "Hybrid, New York, US, New York, NY",
+   "mission": true,
+   "org": "Columbia Law School",
+   "posted": "2026-11-30T12:00:00+00:00",
+   "source": "Idealist",
+   "title": "Multimedia Producer",
+   "url": "https://www.idealist.org/en/nonprofit-job/a16416ec99c24219a8084d0b615d5c17-multimedia-producer-columbia-law-school-new-york",
+   "where": "NYC"
+  },
+  {
    "location": "Remote (United States)",
    "mission": false,
    "org": "Vibrant Emotional Health",
@@ -383,6 +393,16 @@
   {
    "location": "Remote (United States)",
    "mission": false,
+   "org": "JerseySTEM",
+   "posted": "2026-09-30T12:00:00+00:00",
+   "source": "Himalayas",
+   "title": "MKTG312: Video Editor",
+   "url": "https://himalayas.app/companies/jerseystem/jobs/mktg312-video-editor?utm_source=api",
+   "where": "Remote (US)"
+  },
+  {
+   "location": "Remote (United States)",
+   "mission": false,
    "org": "MEM",
    "posted": "2026-09-28T12:00:00+00:00",
    "source": "Himalayas",
@@ -398,16 +418,6 @@
    "source": "Himalayas",
    "title": "Video Editor",
    "url": "https://himalayas.app/companies/my-amazon-guy/jobs/video-editor?utm_source=api",
-   "where": "Remote (US)"
-  },
-  {
-   "location": "Remote (United States)",
-   "mission": false,
-   "org": "Hindu American Foundation",
-   "posted": "2026-09-23T12:00:00+00:00",
-   "source": "Himalayas",
-   "title": "Video Content Producer",
-   "url": "https://himalayas.app/companies/hindu-american-foundation/jobs/video-content-producer-6189389039?utm_source=api",
    "where": "Remote (US)"
   },
   {
@@ -625,6 +635,10 @@
   "multimedia content specialist|easy outsource": {
    "first_seen": "2026-09-30T12:00:00+00:00",
    "posted": "2026-09-21T12:00:00+00:00"
+  },
+  "multimedia producer|columbia law school": {
+   "first_seen": "2026-12-01T12:00:00+00:00",
+   "posted": "2026-11-30T12:00:00+00:00"
   },
   "multimedia producer|her campus media": {
    "first_seen": "2026-11-07T12:00:00+00:00",

@@ -1,6 +1,26 @@
 {
  "items": [
   {
+   "location": "Remote (United States)",
+   "mission": false,
+   "org": "Reflex Media, Inc.",
+   "posted": "2026-12-02T12:00:00+00:00",
+   "source": "Himalayas",
+   "title": "Video Content Producer & Editor",
+   "url": "https://himalayas.app/companies/reflex-media-inc/jobs/video-content-producer-editor?utm_source=api",
+   "where": "Remote (US)"
+  },
+  {
+   "location": "New York, NY, United States",
+   "mission": false,
+   "org": "Hearst",
+   "posted": "2026-12-01T12:00:00-05:00",
+   "source": "Greenhouse",
+   "title": "Post Production Supervisor",
+   "url": "https://job-boards.greenhouse.io/hearst/jobs/4478206009",
+   "where": "NYC"
+  },
+  {
    "location": "Hybrid, New York, US, New York, NY",
    "mission": true,
    "org": "Columbia Law School",
@@ -18,16 +38,6 @@
    "source": "Himalayas",
    "title": "Senior Motion Designer",
    "url": "https://himalayas.app/companies/vibrant-emotional-health/jobs/senior-motion-designer?utm_source=api",
-   "where": "Remote (US)"
-  },
-  {
-   "location": "Remote (USA Only)",
-   "mission": false,
-   "org": "Welo Data",
-   "posted": "2026-11-26T12:00:00+00:00",
-   "source": "We Work Remotely",
-   "title": "Crux - Video and Audio QA - English (US)",
-   "url": "https://weworkremotely.com/remote-jobs/welo-data-crux-video-and-audio-qa-english-us",
    "where": "Remote (US)"
   },
   {
@@ -119,16 +129,6 @@
    "title": "Communications Broadcast Multimedia Production Coordinator AHEO",
    "url": "https://cuny.jobs/bronx-ny/communications-broadcast-multimedia-production-coordinator-aheo/3A5D1DC7DCC54302A3DA5BDEA7C65E56/job/",
    "where": "NYC"
-  },
-  {
-   "location": "Remote (anywhere)",
-   "mission": false,
-   "org": "Content Mindset",
-   "posted": "2026-11-15T12:00:00+00:00",
-   "source": "Himalayas",
-   "title": "AI Video Editor",
-   "url": "https://himalayas.app/companies/content-mindset/jobs/ai-video-editor?utm_source=api",
-   "where": "Remote (US)"
   },
   {
    "location": "Remote (United States)",
@@ -318,16 +318,6 @@
    "source": "Himalayas",
    "title": "Social Media Specialist Video Editor",
    "url": "https://himalayas.app/companies/bluzinc/jobs/social-media-specialist-video-editor?utm_source=api",
-   "where": "Remote (US)"
-  },
-  {
-   "location": "Remote (United States)",
-   "mission": false,
-   "org": "Study.com",
-   "posted": "2026-10-18T12:00:00+00:00",
-   "source": "Himalayas",
-   "title": "Freelance Social Media Video Host - TikTok (Contract)",
-   "url": "https://himalayas.app/companies/study-com/jobs/freelance-social-media-video-host-tiktok-contract-9127408847?utm_source=api",
    "where": "Remote (US)"
   },
   {
@@ -660,6 +650,10 @@
    "first_seen": "2026-11-13T12:00:00+00:00",
    "posted": "2026-11-06T12:00:00+00:00"
   },
+  "post production supervisor|hearst": {
+   "first_seen": "2026-12-02T12:00:00+00:00",
+   "posted": "2026-12-01T12:00:00-05:00"
+  },
   "post production supervisor|vox media": {
    "first_seen": "2026-11-13T12:00:00+00:00",
    "posted": "2026-10-15T12:00:00-04:00"
@@ -815,6 +809,10 @@
   "video commercial editor and producer|manhattan university": {
    "first_seen": "2026-11-11T12:00:00+00:00",
    "posted": "2026-11-10T12:00:00+00:00"
+  },
+  "video content producer and editor|reflex media": {
+   "first_seen": "2026-12-02T12:00:00+00:00",
+   "posted": "2026-12-02T12:00:00+00:00"
   },
   "video content producer|hindu american foundation": {
    "first_seen": "2026-09-30T12:00:00+00:00",

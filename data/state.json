@@ -21,6 +21,16 @@
    "where": "NYC"
   },
   {
+   "location": "New York, NY",
+   "mission": false,
+   "org": "Columbia University",
+   "posted": "2026-12-01T12:00:00+00:00",
+   "source": "HigherEdJobs",
+   "title": "Multimedia Producer",
+   "url": "https://www.higheredjobs.com/details.cfm?JobCode=179629317",
+   "where": "NYC"
+  },
+  {
    "location": "Hybrid, New York, US, New York, NY",
    "mission": true,
    "org": "Columbia Law School",
@@ -79,16 +89,6 @@
    "title": "Video Distribution Fellowship (January 2027)",
    "url": "https://www.businessinsider.com/work-at-business-insider?gh_jid=6265513004",
    "where": "NYC"
-  },
-  {
-   "location": "Remote (United States)",
-   "mission": false,
-   "org": "NewGen",
-   "posted": "2026-11-19T12:00:00+00:00",
-   "source": "Himalayas",
-   "title": "Freelance Motion Designer / Animator",
-   "url": "https://himalayas.app/companies/newgen/jobs/freelance-motion-designer-animator?utm_source=api",
-   "where": "Remote (US)"
   },
   {
    "location": "Remote (United States)",
@@ -191,16 +191,6 @@
    "where": "NYC"
   },
   {
-   "location": "Bronx, NY",
-   "mission": false,
-   "org": "Lehman College",
-   "posted": "2026-11-10T12:00:00+00:00",
-   "source": "HigherEdJobs",
-   "title": "Communications Broadcast & Multimedia Production Coordinator (aHEO)",
-   "url": "https://www.higheredjobs.com/details.cfm?JobCode=179612857",
-   "where": "NYC"
-  },
-  {
    "location": "Remote (United States)",
    "mission": false,
    "org": "Her Campus Media",
@@ -239,26 +229,6 @@
    "title": "Creative Video Producer",
    "url": "https://himalayas.app/companies/care-access/jobs/creative-video-producer?utm_source=api",
    "where": "Remote (US)"
-  },
-  {
-   "location": "San Francisco, CA, US; Remote, US",
-   "mission": false,
-   "org": "Pinterest",
-   "posted": "2026-11-03T12:00:00-05:00",
-   "source": "Greenhouse",
-   "title": "Motion Designer, PPM SMB",
-   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8268342",
-   "where": "Remote (US)"
-  },
-  {
-   "location": "New York, New York, USA",
-   "mission": false,
-   "org": "Datadog",
-   "posted": "2026-11-02T12:00:00-05:00",
-   "source": "Greenhouse",
-   "title": "Video Script Writer",
-   "url": "https://careers.datadoghq.com/detail/8346246/?gh_jid=8346246",
-   "where": "NYC"
   },
   {
    "location": "Remote (United States)",
@@ -629,6 +599,10 @@
   "multimedia producer|columbia law school": {
    "first_seen": "2026-12-01T12:00:00+00:00",
    "posted": "2026-11-30T12:00:00+00:00"
+  },
+  "multimedia producer|columbia university": {
+   "first_seen": "2026-12-03T12:00:00+00:00",
+   "posted": "2026-12-01T12:00:00+00:00"
   },
   "multimedia producer|her campus media": {
    "first_seen": "2026-11-07T12:00:00+00:00",

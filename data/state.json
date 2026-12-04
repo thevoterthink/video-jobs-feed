@@ -1,6 +1,26 @@
 {
  "items": [
   {
+   "location": "New York, NY, United States",
+   "mission": false,
+   "org": "Hearst",
+   "posted": "2026-12-03T12:00:00-05:00",
+   "source": "Greenhouse",
+   "title": "Post Production Coordinator",
+   "url": "https://job-boards.greenhouse.io/hearst/jobs/4478304009",
+   "where": "NYC"
+  },
+  {
+   "location": "Remote (United States + 2 other countries)",
+   "mission": false,
+   "org": "Electrify Video Partners",
+   "posted": "2026-12-02T12:00:00+00:00",
+   "source": "Himalayas",
+   "title": "Video Editor (Freelancer), Fireship",
+   "url": "https://himalayas.app/companies/electrify-video-partners/jobs/video-editor-freelancer-fireship?utm_source=api",
+   "where": "Remote (US)"
+  },
+  {
    "location": "Remote (United States)",
    "mission": false,
    "org": "Reflex Media, Inc.",
@@ -624,6 +644,10 @@
    "first_seen": "2026-11-13T12:00:00+00:00",
    "posted": "2026-11-06T12:00:00+00:00"
   },
+  "post production coordinator|hearst": {
+   "first_seen": "2026-12-04T12:00:00+00:00",
+   "posted": "2026-12-03T12:00:00-05:00"
+  },
   "post production supervisor|hearst": {
    "first_seen": "2026-12-02T12:00:00+00:00",
    "posted": "2026-12-01T12:00:00-05:00"
@@ -827,6 +851,10 @@
   "video editor creative producer marketing and direct response|scaling com": {
    "first_seen": "2026-11-02T12:00:00+00:00",
    "posted": "2026-10-09T12:00:00+00:00"
+  },
+  "video editor fireship|electrify video partners": {
+   "first_seen": "2026-12-04T12:00:00+00:00",
+   "posted": "2026-12-02T12:00:00+00:00"
   },
   "video editor remote job|enthuziastic": {
    "first_seen": "2026-10-20T12:00:00+00:00",

@@ -1,6 +1,16 @@
 {
  "items": [
   {
+   "location": "Remote (Virgin Islands, U.S. + 44 other countries)",
+   "mission": false,
+   "org": "Global Initiative Against Transnational Organized Crime",
+   "posted": "2026-12-06T12:00:00+00:00",
+   "source": "Himalayas",
+   "title": "Video Producer - Maternity Cover - Global News and Current Affairs - Reactive Co",
+   "url": "https://himalayas.app/companies/global-initiative-against-transnational-organized-crime/jobs/video-producer-maternity-cover-global-news-and-current-affairs-reactive-co?utm_source=api",
+   "where": "Remote (US)"
+  },
+  {
    "location": "New York, NY, United States",
    "mission": false,
    "org": "Hearst",
@@ -128,16 +138,6 @@
    "source": "Greenhouse",
    "title": "Senior Video Producer, Pivot",
    "url": "http://boards.greenhouse.io/voxmedia/jobs/8379382?gh_jid=8379382",
-   "where": "NYC"
-  },
-  {
-   "location": "Bronx, NY",
-   "mission": false,
-   "org": "CUNY",
-   "posted": null,
-   "source": "CUNY",
-   "title": "Communications Broadcast Multimedia Production Coordinator AHEO",
-   "url": "https://cuny.jobs/bronx-ny/communications-broadcast-multimedia-production-coordinator-aheo/3A5D1DC7DCC54302A3DA5BDEA7C65E56/job/",
    "where": "NYC"
   },
   {
@@ -887,6 +887,10 @@
   "video producer editor performance marketing|first media": {
    "first_seen": "2026-10-29T12:00:00+00:00",
    "posted": "2026-10-29T12:00:00+00:00"
+  },
+  "video producer maternity cover global news and current affairs reactive|global initiative against transnational organized crime": {
+   "first_seen": "2026-12-06T12:00:00+00:00",
+   "posted": "2026-12-06T12:00:00+00:00"
   },
   "video producer meaww news mcgill|meaww": {
    "first_seen": "2026-10-20T12:00:00+00:00",

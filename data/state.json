@@ -1,6 +1,16 @@
 {
  "items": [
   {
+   "location": "Remote (Anywhere in the World)",
+   "mission": false,
+   "org": "Reddit",
+   "posted": "2026-12-08T12:00:00+00:00",
+   "source": "We Work Remotely",
+   "title": "Senior Machine Learning Manager, Video Ranking",
+   "url": "https://weworkremotely.com/remote-jobs/reddit-senior-machine-learning-manager-video-ranking?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "where": "Remote (US)"
+  },
+  {
    "location": "Remote (Virgin Islands, U.S. + 44 other countries)",
    "mission": false,
    "org": "Global Initiative Against Transnational Organized Crime",
@@ -8,6 +18,16 @@
    "source": "Himalayas",
    "title": "Video Producer - Maternity Cover - Global News and Current Affairs - Reactive Co",
    "url": "https://himalayas.app/companies/global-initiative-against-transnational-organized-crime/jobs/video-producer-maternity-cover-global-news-and-current-affairs-reactive-co?utm_source=api",
+   "where": "Remote (US)"
+  },
+  {
+   "location": "Remote (United States)",
+   "mission": false,
+   "org": "Pavago",
+   "posted": "2026-12-05T12:00:00+00:00",
+   "source": "Himalayas",
+   "title": "Video Editor",
+   "url": "https://himalayas.app/companies/pavago/jobs/video-editor-6939674992?utm_source=api",
    "where": "Remote (US)"
   },
   {
@@ -231,13 +251,13 @@
    "where": "Remote (US)"
   },
   {
-   "location": "Remote (United States)",
+   "location": "Remote (Anywhere in the World)",
    "mission": false,
-   "org": "CatFace",
-   "posted": "2026-10-28T12:00:00+00:00",
-   "source": "Himalayas",
-   "title": "Contract Commercial Video & Photo Editor",
-   "url": "https://himalayas.app/companies/catface/jobs/contract-commercial-video-photo-editor?utm_source=api",
+   "org": "Pinterest",
+   "posted": "2026-10-30T12:00:00-04:00",
+   "source": "We Work Remotely",
+   "title": "Staff Motion Designer, Design Innovation",
+   "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-motion-designer-design-innovation?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
    "where": "Remote (US)"
   },
   {
@@ -664,6 +684,10 @@
    "first_seen": "2026-11-01T12:00:00+00:00",
    "posted": "2026-11-01T12:00:00+00:00"
   },
+  "senior machine learning manager video ranking|reddit": {
+   "first_seen": "2026-12-08T12:00:00+00:00",
+   "posted": "2026-12-08T12:00:00+00:00"
+  },
   "senior motion designer|alphasense": {
    "first_seen": "2026-10-04T12:00:00+00:00",
    "posted": "2026-09-13T12:00:00+00:00"
@@ -863,6 +887,10 @@
   "video editor|my amazon guy": {
    "first_seen": "2026-09-30T12:00:00+00:00",
    "posted": "2026-09-27T12:00:00+00:00"
+  },
+  "video editor|pavago": {
+   "first_seen": "2026-12-08T12:00:00+00:00",
+   "posted": "2026-12-05T12:00:00+00:00"
   },
   "video editor|sortitt": {
    "first_seen": "2026-09-30T12:00:00+00:00",

@@ -1,13 +1,33 @@
 {
  "items": [
   {
+   "location": "New York, NY, United States",
+   "mission": false,
+   "org": "Hearst",
+   "posted": "2026-12-09T12:00:00-05:00",
+   "source": "Greenhouse",
+   "title": "Social Video Producer/ Editor, Good Housekeeping",
+   "url": "https://job-boards.greenhouse.io/hearst/jobs/4476645009",
+   "where": "NYC"
+  },
+  {
+   "location": "Remote (United States)",
+   "mission": false,
+   "org": "Tenengroup Ltd.",
+   "posted": "2026-12-08T12:00:00+00:00",
+   "source": "Himalayas",
+   "title": "Social Media Content Creator (AI & Video Freelance Position)",
+   "url": "https://himalayas.app/companies/tenengroup-ltd/jobs/social-media-content-creator-ai-video-freelance-position?utm_source=api",
+   "where": "Remote (US)"
+  },
+  {
    "location": "Remote (Anywhere in the World)",
    "mission": false,
-   "org": "Reddit",
-   "posted": "2026-12-08T12:00:00+00:00",
+   "org": "Lunavia",
+   "posted": "2026-12-07T12:00:00+00:00",
    "source": "We Work Remotely",
-   "title": "Senior Machine Learning Manager, Video Ranking",
-   "url": "https://weworkremotely.com/remote-jobs/reddit-senior-machine-learning-manager-video-ranking?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "title": "AI Drama Video Editor - $2.5K\u2013$3K/mo Base + % of Ad Spend + Uncapped Bonuses (Full-Time, Remote)",
+   "url": "https://weworkremotely.com/remote-jobs/lunavia-ai-drama-video-editor-2-5k-3k-mo-base-of-ad-spend-uncapped?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
    "where": "Remote (US)"
   },
   {
@@ -18,16 +38,6 @@
    "source": "Himalayas",
    "title": "Video Producer - Maternity Cover - Global News and Current Affairs - Reactive Co",
    "url": "https://himalayas.app/companies/global-initiative-against-transnational-organized-crime/jobs/video-producer-maternity-cover-global-news-and-current-affairs-reactive-co?utm_source=api",
-   "where": "Remote (US)"
-  },
-  {
-   "location": "Remote (United States)",
-   "mission": false,
-   "org": "Pavago",
-   "posted": "2026-12-05T12:00:00+00:00",
-   "source": "Himalayas",
-   "title": "Video Editor",
-   "url": "https://himalayas.app/companies/pavago/jobs/video-editor-6939674992?utm_source=api",
    "where": "Remote (US)"
   },
   {
@@ -71,6 +81,16 @@
    "where": "NYC"
   },
   {
+   "location": "Remote (Anywhere in the World)",
+   "mission": false,
+   "org": "Forward Push Law Firm Marketing",
+   "posted": "2026-12-01T12:00:00+00:00",
+   "source": "We Work Remotely",
+   "title": "Video Editor (Full Time, Remote)",
+   "url": "https://weworkremotely.com/remote-jobs/forward-push-law-firm-marketing-video-editor-full-time-remote-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
+   "where": "Remote (US)"
+  },
+  {
    "location": "New York, NY",
    "mission": false,
    "org": "Columbia University",
@@ -78,16 +98,6 @@
    "source": "HigherEdJobs",
    "title": "Multimedia Producer",
    "url": "https://www.higheredjobs.com/details.cfm?JobCode=179629317",
-   "where": "NYC"
-  },
-  {
-   "location": "Hybrid, New York, US, New York, NY",
-   "mission": true,
-   "org": "Columbia Law School",
-   "posted": "2026-11-30T12:00:00+00:00",
-   "source": "Idealist",
-   "title": "Multimedia Producer",
-   "url": "https://www.idealist.org/en/nonprofit-job/a16416ec99c24219a8084d0b615d5c17-multimedia-producer-columbia-law-school-new-york",
    "where": "NYC"
   },
   {
@@ -119,16 +129,6 @@
    "title": "Videographers, Content Creators, and Filmmakers Needed to Help Train AI Models",
    "url": "https://himalayas.app/companies/lifted-an-upwork-company/jobs/videographers-content-creators-and-filmmakers-needed-to-help-train-ai-models?utm_source=api",
    "where": "Remote (US)"
-  },
-  {
-   "location": "New York, New York, United States",
-   "mission": false,
-   "org": "Business Insider",
-   "posted": "2026-11-19T12:00:00-05:00",
-   "source": "Greenhouse",
-   "title": "Video Distribution Fellowship (January 2027)",
-   "url": "https://www.businessinsider.com/work-at-business-insider?gh_jid=6265513004",
-   "where": "NYC"
   },
   {
    "location": "Remote (United States)",
@@ -211,16 +211,6 @@
    "where": "Remote (US)"
   },
   {
-   "location": "Riverdale, NY",
-   "mission": false,
-   "org": "Manhattan University",
-   "posted": "2026-11-10T12:00:00+00:00",
-   "source": "HigherEdJobs",
-   "title": "Video Commercial Editor and Producer",
-   "url": "https://www.higheredjobs.com/details.cfm?JobCode=179612421",
-   "where": "NYC"
-  },
-  {
    "location": "Remote (United States)",
    "mission": false,
    "org": "Her Campus Media",
@@ -228,16 +218,6 @@
    "source": "Himalayas",
    "title": "Multimedia Producer (Video & Audio)",
    "url": "https://himalayas.app/companies/her-campus-media/jobs/multimedia-producer-video-audio?utm_source=api",
-   "where": "Remote (US)"
-  },
-  {
-   "location": "Remote (United States)",
-   "mission": false,
-   "org": "Study.com",
-   "posted": "2026-11-06T12:00:00+00:00",
-   "source": "Himalayas",
-   "title": "Social Media Video Talent - Education (Contract)",
-   "url": "https://himalayas.app/companies/study-com/jobs/social-media-video-talent-education-contract?utm_source=api",
    "where": "Remote (US)"
   },
   {
@@ -455,6 +435,10 @@
   "ad creative video editor rundown|electrify video partners": {
    "first_seen": "2026-10-09T12:00:00+00:00",
    "posted": "2026-10-09T12:00:00+00:00"
+  },
+  "ai drama video editor 2 5k 3k mo base of ad spend uncapped bonuses|lunavia": {
+   "first_seen": "2026-12-10T12:00:00+00:00",
+   "posted": "2026-12-07T12:00:00+00:00"
   },
   "ai social video producer|shade room": {
    "first_seen": "2026-09-30T12:00:00+00:00",
@@ -732,6 +716,10 @@
    "first_seen": "2026-10-02T12:00:00+00:00",
    "posted": "2026-10-02T12:00:00+00:00"
   },
+  "social media content creator|tenengroup": {
+   "first_seen": "2026-12-10T12:00:00+00:00",
+   "posted": "2026-12-08T12:00:00+00:00"
+  },
   "social media specialist video editor|bluzinc": {
    "first_seen": "2026-10-18T12:00:00+00:00",
    "posted": "2026-10-18T12:00:00+00:00"
@@ -747,6 +735,10 @@
   "social video producer and editor|apex for youth": {
    "first_seen": "2026-09-30T12:00:00+00:00",
    "posted": "2026-09-24T12:00:00+00:00"
+  },
+  "social video producer editor good housekeeping|hearst": {
+   "first_seen": "2026-12-10T12:00:00+00:00",
+   "posted": "2026-12-09T12:00:00-05:00"
   },
   "social video producer elle|hearst": {
    "first_seen": "2026-11-13T12:00:00+00:00",
@@ -871,6 +863,10 @@
   "video editor|floowi": {
    "first_seen": "2026-10-08T12:00:00+00:00",
    "posted": "2026-10-08T12:00:00+00:00"
+  },
+  "video editor|forward push law firm marketing": {
+   "first_seen": "2026-12-10T12:00:00+00:00",
+   "posted": "2026-12-01T12:00:00+00:00"
   },
   "video editor|kalshi": {
    "first_seen": "2026-11-13T12:00:00+00:00",

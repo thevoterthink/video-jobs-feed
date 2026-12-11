@@ -1,6 +1,16 @@
 {
  "items": [
   {
+   "location": "New York, NY",
+   "mission": false,
+   "org": "Semafor",
+   "posted": "2026-12-10T12:00:00-05:00",
+   "source": "Greenhouse",
+   "title": "Booking Producer, Semafor Video",
+   "url": "https://job-boards.greenhouse.io/semafor/jobs/4762565005",
+   "where": "NYC"
+  },
+  {
    "location": "New York, NY, United States",
    "mission": false,
    "org": "Hearst",
@@ -41,6 +51,16 @@
    "where": "Remote (US)"
   },
   {
+   "location": "Remote (United States)",
+   "mission": false,
+   "org": "Pavago",
+   "posted": "2026-12-05T12:00:00+00:00",
+   "source": "Himalayas",
+   "title": "Video Editor",
+   "url": "https://himalayas.app/companies/pavago/jobs/video-editor-6939674992?utm_source=api",
+   "where": "Remote (US)"
+  },
+  {
    "location": "New York, NY, United States",
    "mission": false,
    "org": "Hearst",
@@ -58,16 +78,6 @@
    "source": "Himalayas",
    "title": "Video Editor (Freelancer), Fireship",
    "url": "https://himalayas.app/companies/electrify-video-partners/jobs/video-editor-freelancer-fireship?utm_source=api",
-   "where": "Remote (US)"
-  },
-  {
-   "location": "Remote (United States)",
-   "mission": false,
-   "org": "Reflex Media, Inc.",
-   "posted": "2026-12-02T12:00:00+00:00",
-   "source": "Himalayas",
-   "title": "Video Content Producer & Editor",
-   "url": "https://himalayas.app/companies/reflex-media-inc/jobs/video-content-producer-editor?utm_source=api",
    "where": "Remote (US)"
   },
   {
@@ -383,6 +393,16 @@
   {
    "location": "Remote (United States)",
    "mission": false,
+   "org": "Hindu American Foundation",
+   "posted": "2026-09-23T12:00:00+00:00",
+   "source": "Himalayas",
+   "title": "Video Content Producer",
+   "url": "https://himalayas.app/companies/hindu-american-foundation/jobs/video-content-producer-6189389039?utm_source=api",
+   "where": "Remote (US)"
+  },
+  {
+   "location": "Remote (United States)",
+   "mission": false,
    "org": "Filmless",
    "posted": "2026-09-22T12:00:00+00:00",
    "source": "Himalayas",
@@ -475,6 +495,10 @@
   "bilingual video producer writer director|relx": {
    "first_seen": "2026-10-08T12:00:00+00:00",
    "posted": "2026-10-08T12:00:00+00:00"
+  },
+  "booking producer semafor video|semafor": {
+   "first_seen": "2026-12-11T12:00:00+00:00",
+   "posted": "2026-12-10T12:00:00-05:00"
   },
   "broadcast motion designer 1648|akube": {
    "first_seen": "2026-10-29T12:00:00+00:00",

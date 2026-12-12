@@ -1,6 +1,16 @@
 {
  "items": [
   {
+   "location": "Remote (United States)",
+   "mission": false,
+   "org": "MHC Property Management, LP",
+   "posted": "2026-12-11T12:00:00+00:00",
+   "source": "Himalayas",
+   "title": "Video Specialist",
+   "url": "https://himalayas.app/companies/mhc-property-management-lp/jobs/video-specialist?utm_source=api",
+   "where": "Remote (US)"
+  },
+  {
    "location": "New York, NY",
    "mission": false,
    "org": "Semafor",
@@ -9,6 +19,16 @@
    "title": "Booking Producer, Semafor Video",
    "url": "https://job-boards.greenhouse.io/semafor/jobs/4762565005",
    "where": "NYC"
+  },
+  {
+   "location": "Remote (Virgin Islands, U.S. + 44 other countries)",
+   "mission": false,
+   "org": "GoFasti",
+   "posted": "2026-12-10T12:00:00+00:00",
+   "source": "Himalayas",
+   "title": "1212 - Motion Graphics Designer",
+   "url": "https://himalayas.app/companies/gofasti/jobs/1212-motion-graphics-designer?utm_source=api",
+   "where": "Remote (US)"
   },
   {
    "location": "New York, NY, United States",
@@ -129,6 +149,16 @@
    "title": "Audience Manager, Video",
    "url": "https://www.businessinsider.com/work-at-business-insider?gh_jid=6261568004",
    "where": "NYC"
+  },
+  {
+   "location": "Remote (United States + 2 other countries)",
+   "mission": false,
+   "org": "Kirin",
+   "posted": "2026-11-24T12:00:00+00:00",
+   "source": "Himalayas",
+   "title": "\u6d88\u8d39\u786c\u4ef6 CG \u52a8\u6001\u8bbe\u8ba1\u5e08 / CG Motion Designer \u2013 Consumer Hardware",
+   "url": "https://himalayas.app/companies/kirin/jobs/cg-cg-motion-designer-consumer-hardware?utm_source=api",
+   "where": "Remote (US)"
   },
   {
    "location": "Remote (United States + 23 other countries)",
@@ -393,16 +423,6 @@
   {
    "location": "Remote (United States)",
    "mission": false,
-   "org": "Hindu American Foundation",
-   "posted": "2026-09-23T12:00:00+00:00",
-   "source": "Himalayas",
-   "title": "Video Content Producer",
-   "url": "https://himalayas.app/companies/hindu-american-foundation/jobs/video-content-producer-6189389039?utm_source=api",
-   "where": "Remote (US)"
-  },
-  {
-   "location": "Remote (United States)",
-   "mission": false,
    "org": "Filmless",
    "posted": "2026-09-22T12:00:00+00:00",
    "source": "Himalayas",
@@ -452,6 +472,10 @@
   }
  ],
  "seen": {
+  "1212 motion graphics designer|gofasti": {
+   "first_seen": "2026-12-12T12:00:00+00:00",
+   "posted": "2026-12-10T12:00:00+00:00"
+  },
   "ad creative video editor rundown|electrify video partners": {
    "first_seen": "2026-10-09T12:00:00+00:00",
    "posted": "2026-10-09T12:00:00+00:00"
@@ -503,6 +527,10 @@
   "broadcast motion designer 1648|akube": {
    "first_seen": "2026-10-29T12:00:00+00:00",
    "posted": "2026-10-29T12:00:00+00:00"
+  },
+  "cg cg motion designer consumer hardware|kirin": {
+   "first_seen": "2026-12-12T12:00:00+00:00",
+   "posted": "2026-11-24T12:00:00+00:00"
   },
   "cinematic video producer aivera global|nordic investin group": {
    "first_seen": "2026-11-07T12:00:00+00:00",
@@ -983,6 +1011,10 @@
   "video script writer|datadog": {
    "first_seen": "2026-11-13T12:00:00+00:00",
    "posted": "2026-11-02T12:00:00-05:00"
+  },
+  "video specialist|mhc property management lp": {
+   "first_seen": "2026-12-12T12:00:00+00:00",
+   "posted": "2026-12-11T12:00:00+00:00"
   },
   "videographer and video editor|recom": {
    "first_seen": "2026-10-16T12:00:00+00:00",

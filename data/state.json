@@ -1,6 +1,26 @@
 {
  "items": [
   {
+   "location": "New York, NY",
+   "mission": false,
+   "org": "CUNY",
+   "posted": null,
+   "source": "CUNY",
+   "title": "Social Media Video Producer Non Teaching Adjunct Level 3 Office of Communications and Marketing",
+   "url": "https://cuny.jobs/new-york-ny/social-media-video-producer-non-teaching-adjunct-level-3-office-of-communications-and-marketing/AADAD837E772476FA7CE9E469D5282D2/job/",
+   "where": "NYC"
+  },
+  {
+   "location": "New York, NY",
+   "mission": false,
+   "org": "CUNY",
+   "posted": null,
+   "source": "CUNY",
+   "title": "Post Production Manager",
+   "url": "https://cuny.jobs/new-york-ny/post-production-manager/3024E2D09604448194FC5B652A4F17CA/job/",
+   "where": "NYC"
+  },
+  {
    "location": "Remote (United States)",
    "mission": false,
    "org": "MHC Property Management, LP",
@@ -229,16 +249,6 @@
    "title": "Video Producer",
    "url": "https://himalayas.app/companies/usa-today/jobs/video-producer?utm_source=api",
    "where": "Remote (US)"
-  },
-  {
-   "location": "New York, New York, United States",
-   "mission": false,
-   "org": "Business Insider",
-   "posted": "2026-11-13T12:00:00-05:00",
-   "source": "Greenhouse",
-   "title": "Programmer, Streaming & Video Operations",
-   "url": "https://www.businessinsider.com/work-at-business-insider?gh_jid=6261740004",
-   "where": "NYC"
   },
   {
    "location": "Remote (United States)",
@@ -684,6 +694,10 @@
    "first_seen": "2026-12-04T12:00:00+00:00",
    "posted": "2026-12-03T12:00:00-05:00"
   },
+  "post production manager|cuny": {
+   "first_seen": "2026-12-14T12:00:00+00:00",
+   "posted": null
+  },
   "post production supervisor|hearst": {
    "first_seen": "2026-12-02T12:00:00+00:00",
    "posted": "2026-12-01T12:00:00-05:00"
@@ -779,6 +793,10 @@
   "social media video editor|sociable society": {
    "first_seen": "2026-10-04T12:00:00+00:00",
    "posted": "2026-10-04T12:00:00+00:00"
+  },
+  "social media video producer non teaching adjunct level 3 office of communications and marketing|cuny": {
+   "first_seen": "2026-12-14T12:00:00+00:00",
+   "posted": null
   },
   "social media video talent education|study com": {
    "first_seen": "2026-11-10T12:00:00+00:00",

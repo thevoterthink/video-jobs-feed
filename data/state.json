@@ -23,6 +23,16 @@
   {
    "location": "Remote (United States)",
    "mission": false,
+   "org": "Colab",
+   "posted": "2026-12-14T12:00:00+00:00",
+   "source": "Himalayas",
+   "title": "Content Creator \u2013 Social Media & Video Production",
+   "url": "https://himalayas.app/companies/colablosangeles/jobs/content-creator-social-media-video-production?utm_source=api",
+   "where": "Remote (US)"
+  },
+  {
+   "location": "Remote (United States)",
+   "mission": false,
    "org": "MHC Property Management, LP",
    "posted": "2026-12-11T12:00:00+00:00",
    "source": "Himalayas",
@@ -191,6 +201,16 @@
    "where": "Remote (US)"
   },
   {
+   "location": "Remote (United States + 126 other countries)",
+   "mission": false,
+   "org": "Novra",
+   "posted": "2026-11-19T12:00:00+00:00",
+   "source": "Himalayas",
+   "title": "Senior Motion Designer",
+   "url": "https://himalayas.app/companies/novra/jobs/senior-motion-designer?utm_source=api",
+   "where": "Remote (US)"
+  },
+  {
    "location": "Remote (United States)",
    "mission": false,
    "org": "HUSH",
@@ -248,6 +268,16 @@
    "source": "Himalayas",
    "title": "Video Producer",
    "url": "https://himalayas.app/companies/usa-today/jobs/video-producer?utm_source=api",
+   "where": "Remote (US)"
+  },
+  {
+   "location": "Remote (USA)",
+   "mission": false,
+   "org": "Kalshi",
+   "posted": "2026-11-13T12:00:00+00:00",
+   "source": "Jobicy",
+   "title": "Video Editor",
+   "url": "https://jobicy.com/jobs/155198-video-editor",
    "where": "Remote (US)"
   },
   {
@@ -351,16 +381,6 @@
    "where": "Remote (US)"
   },
   {
-   "location": "Remote (United States)",
-   "mission": false,
-   "org": "Gannett",
-   "posted": "2026-10-16T12:00:00+00:00",
-   "source": "Himalayas",
-   "title": "Associate Video Producer",
-   "url": "https://himalayas.app/companies/gannett/jobs/associate-video-producer?utm_source=api",
-   "where": "Remote (US)"
-  },
-  {
    "location": "Remote (USA, Canada, Ireland and UK ONLY)",
    "mission": false,
    "org": "Marker Video",
@@ -428,6 +448,16 @@
    "source": "Himalayas",
    "title": "Video Editor",
    "url": "https://himalayas.app/companies/my-amazon-guy/jobs/video-editor?utm_source=api",
+   "where": "Remote (US)"
+  },
+  {
+   "location": "Remote (United States)",
+   "mission": false,
+   "org": "Hindu American Foundation",
+   "posted": "2026-09-23T12:00:00+00:00",
+   "source": "Himalayas",
+   "title": "Video Content Producer",
+   "url": "https://himalayas.app/companies/hindu-american-foundation/jobs/video-content-producer-6189389039?utm_source=api",
    "where": "Remote (US)"
   },
   {
@@ -565,6 +595,10 @@
   "communications broadcast multimedia production coordinator aheo|cuny": {
    "first_seen": "2026-11-15T12:00:00+00:00",
    "posted": null
+  },
+  "content creator social media and video production|colab": {
+   "first_seen": "2026-12-15T12:00:00+00:00",
+   "posted": "2026-12-14T12:00:00+00:00"
   },
   "content producer videographer and editor|zillow group": {
    "first_seen": "2026-10-10T12:00:00+00:00",
@@ -741,6 +775,10 @@
   "senior motion designer|alphasense": {
    "first_seen": "2026-10-04T12:00:00+00:00",
    "posted": "2026-09-13T12:00:00+00:00"
+  },
+  "senior motion designer|novra": {
+   "first_seen": "2026-12-15T12:00:00+00:00",
+   "posted": "2026-11-19T12:00:00+00:00"
   },
   "senior motion designer|vibrant emotional health": {
    "first_seen": "2026-11-28T12:00:00+00:00",

@@ -1,6 +1,16 @@
 {
  "items": [
   {
+   "location": "New York, NY, United States",
+   "mission": false,
+   "org": "Hearst",
+   "posted": "2026-12-16T12:00:00-05:00",
+   "source": "Greenhouse",
+   "title": "Social Video Producer, Esquire",
+   "url": "https://job-boards.greenhouse.io/hearst/jobs/4470834009",
+   "where": "NYC"
+  },
+  {
    "location": "New York, NY",
    "mission": false,
    "org": "CUNY",
@@ -231,16 +241,6 @@
    "where": "NYC"
   },
   {
-   "location": "New York, New York",
-   "mission": false,
-   "org": "Vox Media",
-   "posted": "2026-11-16T12:00:00-05:00",
-   "source": "Greenhouse",
-   "title": "Senior Video Producer, Pivot",
-   "url": "http://boards.greenhouse.io/voxmedia/jobs/8379382?gh_jid=8379382",
-   "where": "NYC"
-  },
-  {
    "location": "Remote (United States)",
    "mission": false,
    "org": "More Perfect Union Action",
@@ -248,26 +248,6 @@
    "source": "Himalayas",
    "title": "Vertical Video Producer",
    "url": "https://himalayas.app/companies/more-perfect-union-action/jobs/vertical-video-producer?utm_source=api",
-   "where": "Remote (US)"
-  },
-  {
-   "location": "Remote (United States)",
-   "mission": false,
-   "org": "Gannett",
-   "posted": "2026-11-14T12:00:00+00:00",
-   "source": "Himalayas",
-   "title": "Video Producer",
-   "url": "https://himalayas.app/companies/gannett/jobs/video-producer?utm_source=api",
-   "where": "Remote (US)"
-  },
-  {
-   "location": "Remote (United States)",
-   "mission": false,
-   "org": "USA TODAY",
-   "posted": "2026-11-14T12:00:00+00:00",
-   "source": "Himalayas",
-   "title": "Video Producer",
-   "url": "https://himalayas.app/companies/usa-today/jobs/video-producer?utm_source=api",
    "where": "Remote (US)"
   },
   {
@@ -308,6 +288,16 @@
    "source": "Himalayas",
    "title": "Creative Video Producer",
    "url": "https://himalayas.app/companies/care-access/jobs/creative-video-producer?utm_source=api",
+   "where": "Remote (US)"
+  },
+  {
+   "location": "Remote (United States)",
+   "mission": false,
+   "org": "Project Management Institute, Inc.",
+   "posted": "2026-11-03T12:00:00+00:00",
+   "source": "Himalayas",
+   "title": "Creator & Social Video Producer",
+   "url": "https://himalayas.app/companies/project-management-institute-inc/jobs/creator-social-video-producer?utm_source=api",
    "where": "Remote (US)"
   },
   {
@@ -391,13 +381,13 @@
    "where": "Remote (US)"
   },
   {
-   "location": "Remote (USA, Canada, Ireland and UK ONLY)",
+   "location": "Remote (United States)",
    "mission": false,
-   "org": "Marker Video",
-   "posted": "2026-10-15T12:00:00-04:00",
-   "source": "Working Nomads",
-   "title": "Video Creator (100% remote)",
-   "url": "https://www.workingnomads.com/job/go/2027058/",
+   "org": "Petlab Co.",
+   "posted": "2026-10-15T12:00:00+00:00",
+   "source": "Himalayas",
+   "title": "Video Editor and Producer (AI & Performance Ads) Remote in USA",
+   "url": "https://himalayas.app/companies/petlab-co/jobs/video-editor-and-producer-ai-performance-ads-remote-in-usa-4045461277?utm_source=api",
    "where": "Remote (US)"
   },
   {
@@ -861,6 +851,10 @@
   "social video producer elle|hearst": {
    "first_seen": "2026-11-13T12:00:00+00:00",
    "posted": "2026-10-26T12:00:00-04:00"
+  },
+  "social video producer esquire|hearst": {
+   "first_seen": "2026-12-16T12:00:00+00:00",
+   "posted": "2026-12-16T12:00:00-05:00"
   },
   "social video specialist|gannett": {
    "first_seen": "2026-09-30T12:00:00+00:00",

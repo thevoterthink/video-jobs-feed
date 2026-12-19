@@ -1,6 +1,16 @@
 {
  "items": [
   {
+   "location": "Remote (United States)",
+   "mission": false,
+   "org": "DEPT\u00ae",
+   "posted": "2026-12-19T12:00:00+00:00",
+   "source": "Himalayas",
+   "title": "Principal, Motion Design - Creative - US Remote",
+   "url": "https://himalayas.app/companies/dept/jobs/principal-motion-design-creative-us-remote?utm_source=api",
+   "where": "Remote (US)"
+  },
+  {
    "location": "New York, NY, United States",
    "mission": false,
    "org": "Hearst",
@@ -539,6 +549,10 @@
   "post production supervisor|vox media": {
    "first_seen": "2026-11-13T12:00:00+00:00",
    "posted": "2026-10-15T12:00:00-04:00"
+  },
+  "principal motion design creative us remote|dept": {
+   "first_seen": "2026-12-19T12:00:00+00:00",
+   "posted": "2026-12-19T12:00:00+00:00"
   },
   "producer vox video|vox media": {
    "first_seen": "2026-11-17T12:00:00+00:00",

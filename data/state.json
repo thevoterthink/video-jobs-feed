@@ -171,26 +171,6 @@
    "where": "Remote (US)"
   },
   {
-   "location": "Remote (United States + 126 other countries)",
-   "mission": false,
-   "org": "Novra",
-   "posted": "2026-11-19T12:00:00+00:00",
-   "source": "Himalayas",
-   "title": "Senior Motion Designer",
-   "url": "https://himalayas.app/companies/novra/jobs/senior-motion-designer?utm_source=api",
-   "where": "Remote (US)"
-  },
-  {
-   "location": "Remote (United States)",
-   "mission": false,
-   "org": "HUSH",
-   "posted": "2026-11-18T12:00:00+00:00",
-   "source": "Himalayas",
-   "title": "Freelance Motion Designer",
-   "url": "https://himalayas.app/companies/hush/jobs/freelance-motion-designer?utm_source=api",
-   "where": "Remote (US)"
-  },
-  {
    "location": "Remote (USA)",
    "mission": false,
    "org": "Kalshi",
@@ -198,36 +178,6 @@
    "source": "Jobicy",
    "title": "Video Editor",
    "url": "https://jobicy.com/jobs/155198-video-editor",
-   "where": "Remote (US)"
-  },
-  {
-   "location": "Remote (United States)",
-   "mission": false,
-   "org": "Artemis ARC",
-   "posted": "2026-11-12T12:00:00+00:00",
-   "source": "Himalayas",
-   "title": "Video/Multimedia Producer",
-   "url": "https://himalayas.app/companies/artemis-arc/jobs/video-multimedia-producer?utm_source=api",
-   "where": "Remote (US)"
-  },
-  {
-   "location": "Remote (United States)",
-   "mission": false,
-   "org": "Care Access",
-   "posted": "2026-11-05T12:00:00+00:00",
-   "source": "Himalayas",
-   "title": "Creative Video Producer",
-   "url": "https://himalayas.app/companies/care-access/jobs/creative-video-producer?utm_source=api",
-   "where": "Remote (US)"
-  },
-  {
-   "location": "Remote (United States)",
-   "mission": false,
-   "org": "Project Management Institute, Inc.",
-   "posted": "2026-11-03T12:00:00+00:00",
-   "source": "Himalayas",
-   "title": "Creator & Social Video Producer",
-   "url": "https://himalayas.app/companies/project-management-institute-inc/jobs/creator-social-video-producer?utm_source=api",
    "where": "Remote (US)"
   },
   {
@@ -248,26 +198,6 @@
    "source": "Himalayas",
    "title": "Senior Video Editor & AI Motion Designer",
    "url": "https://himalayas.app/companies/wolf-games/jobs/senior-video-editor-ai-motion-designer?utm_source=api",
-   "where": "Remote (US)"
-  },
-  {
-   "location": "Remote (United States)",
-   "mission": false,
-   "org": "FDB",
-   "posted": "2026-10-25T12:00:00+00:00",
-   "source": "Himalayas",
-   "title": "Features Multimedia Journalist (San Francisco)",
-   "url": "https://himalayas.app/companies/fdb/jobs/features-multimedia-journalist-san-francisco?utm_source=api",
-   "where": "Remote (US)"
-  },
-  {
-   "location": "Remote (United States)",
-   "mission": false,
-   "org": "Communitas International",
-   "posted": "2026-10-20T12:00:00+00:00",
-   "source": "Himalayas",
-   "title": "Videographer",
-   "url": "https://himalayas.app/companies/communitas-international/jobs/videographer?utm_source=api",
    "where": "Remote (US)"
   },
   {
@@ -363,16 +293,6 @@
   {
    "location": "Remote (United States)",
    "mission": false,
-   "org": "Hindu American Foundation",
-   "posted": "2026-09-23T12:00:00+00:00",
-   "source": "Himalayas",
-   "title": "Video Content Producer",
-   "url": "https://himalayas.app/companies/hindu-american-foundation/jobs/video-content-producer-6189389039?utm_source=api",
-   "where": "Remote (US)"
-  },
-  {
-   "location": "Remote (United States)",
-   "mission": false,
    "org": "Filmless",
    "posted": "2026-09-22T12:00:00+00:00",
    "source": "Himalayas",
@@ -383,41 +303,11 @@
   {
    "location": "Remote (United States)",
    "mission": false,
-   "org": "Get Engaged",
-   "posted": "2026-09-20T12:00:00+00:00",
-   "source": "Himalayas",
-   "title": "Videographer",
-   "url": "https://himalayas.app/companies/get-engaged/jobs/videographer?utm_source=api",
-   "where": "Remote (US)"
-  },
-  {
-   "location": "Remote (United States)",
-   "mission": false,
-   "org": "Active Theory",
-   "posted": "2026-09-20T12:00:00+00:00",
-   "source": "Himalayas",
-   "title": "Motion Designer",
-   "url": "https://himalayas.app/companies/active-theory/jobs/motion-designer?utm_source=api",
-   "where": "Remote (US)"
-  },
-  {
-   "location": "Remote (United States)",
-   "mission": false,
    "org": "Wattpad",
    "posted": "2026-09-11T12:00:00+00:00",
    "source": "Himalayas",
    "title": "[WEBTOON] Social Media Script Writer/Video Editor (Freelancer)",
    "url": "https://himalayas.app/companies/wattpad/jobs/webtoon-social-media-script-writer-video-editor-freelancer?utm_source=api",
-   "where": "Remote (US)"
-  },
-  {
-   "location": "Remote (United States)",
-   "mission": false,
-   "org": "Vox Media",
-   "posted": "2026-09-04T12:00:00+00:00",
-   "source": "Himalayas",
-   "title": "Video Producer, On With Kara Swisher",
-   "url": "https://himalayas.app/companies/vox-media/jobs/video-producer-on-with-kara-swisher?utm_source=api",
    "where": "Remote (US)"
   }
  ],

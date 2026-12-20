@@ -1,6 +1,26 @@
 {
  "items": [
   {
+   "location": "Remote (USA)",
+   "mission": false,
+   "org": "Headway.co",
+   "posted": "2026-12-20T12:00:00+00:00",
+   "source": "Jobicy",
+   "title": "Digital Marketing Channel Manager, Social & Premium Video",
+   "url": "https://jobicy.com/jobs/170179-digital-marketing-channel-manager-social-premium-video",
+   "where": "Remote (US)"
+  },
+  {
+   "location": "New York, NY",
+   "mission": false,
+   "org": "CUNY",
+   "posted": null,
+   "source": "CUNY",
+   "title": "Communications Broadcast and Multimedia Production Director HEO Media Director",
+   "url": "https://cuny.jobs/new-york-ny/communications-broadcast-and-multimedia-production-director-heo-media-director/E2361823D7BE4FC3997B0211389E107B/job/",
+   "where": "NYC"
+  },
+  {
    "location": "Remote (United States)",
    "mission": false,
    "org": "DEPT\u00ae",
@@ -394,6 +414,10 @@
    "first_seen": "2026-11-11T12:00:00+00:00",
    "posted": "2026-11-10T12:00:00+00:00"
   },
+  "communications broadcast and multimedia production director heo media director|cuny": {
+   "first_seen": "2026-12-20T12:00:00+00:00",
+   "posted": null
+  },
   "communications broadcast and multimedia production manager|queensborough community college": {
    "first_seen": "2026-09-30T12:00:00+00:00",
    "posted": "2026-09-23T12:00:00+00:00"
@@ -433,6 +457,10 @@
   "crux video and audio qa english|welo data": {
    "first_seen": "2026-11-26T12:00:00+00:00",
    "posted": "2026-11-26T12:00:00+00:00"
+  },
+  "digital marketing channel manager social and premium video|headway": {
+   "first_seen": "2026-12-20T12:00:00+00:00",
+   "posted": "2026-12-20T12:00:00+00:00"
   },
   "director video production|planned parenthood": {
    "first_seen": "2026-09-30T12:00:00+00:00",

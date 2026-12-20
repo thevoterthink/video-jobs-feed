@@ -3,6 +3,26 @@
   {
    "location": "Remote (USA)",
    "mission": false,
+   "org": "Intro",
+   "posted": "2026-12-20T12:00:00+00:00",
+   "source": "Jobicy",
+   "title": "Video Editor, Social Media (Contract)",
+   "url": "https://jobicy.com/jobs/170187-video-editor-social-media-contract",
+   "where": "Remote (US)"
+  },
+  {
+   "location": "Remote (Anywhere in the World)",
+   "mission": false,
+   "org": "garden3d",
+   "posted": "2026-12-20T12:00:00+00:00",
+   "source": "We Work Remotely",
+   "title": "Motion Designer",
+   "url": "https://weworkremotely.com/remote-jobs/garden3d-motion-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+   "where": "Remote (US)"
+  },
+  {
+   "location": "Remote (USA)",
+   "mission": false,
    "org": "Headway.co",
    "posted": "2026-12-20T12:00:00+00:00",
    "source": "Jobicy",
@@ -522,6 +542,10 @@
    "first_seen": "2026-10-02T12:00:00+00:00",
    "posted": "2026-10-02T12:00:00+00:00"
   },
+  "motion designer|garden3d": {
+   "first_seen": "2026-12-20T12:00:00+00:00",
+   "posted": "2026-12-20T12:00:00+00:00"
+  },
   "multimedia content designer|acumenian": {
    "first_seen": "2026-11-06T12:00:00+00:00",
    "posted": "2026-11-06T12:00:00+00:00"
@@ -809,6 +833,10 @@
   "video editor remote job|enthuziastic": {
    "first_seen": "2026-10-20T12:00:00+00:00",
    "posted": "2026-10-20T12:00:00+00:00"
+  },
+  "video editor social media|intro": {
+   "first_seen": "2026-12-20T12:00:00+00:00",
+   "posted": "2026-12-20T12:00:00+00:00"
   },
   "video editor|autohdr": {
    "first_seen": "2026-10-02T12:00:00+00:00",

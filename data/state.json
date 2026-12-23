@@ -1,6 +1,16 @@
 {
  "items": [
   {
+   "location": "Remote (Anywhere in the World)",
+   "mission": false,
+   "org": "Awe Inspired",
+   "posted": "2026-12-22T12:00:00+00:00",
+   "source": "We Work Remotely",
+   "title": "Full-Time Video Editor (Remote, Overseas)",
+   "url": "https://weworkremotely.com/remote-jobs/awe-inspired-full-time-video-editor-remote-overseas?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+   "where": "Remote (US)"
+  },
+  {
    "location": "Remote (USA)",
    "mission": false,
    "org": "Intro",
@@ -313,6 +323,16 @@
   {
    "location": "Remote (United States)",
    "mission": false,
+   "org": "Hindu American Foundation",
+   "posted": "2026-09-23T12:00:00+00:00",
+   "source": "Himalayas",
+   "title": "Video Content Producer",
+   "url": "https://himalayas.app/companies/hindu-american-foundation/jobs/video-content-producer-6189389039?utm_source=api",
+   "where": "Remote (US)"
+  },
+  {
+   "location": "Remote (United States)",
+   "mission": false,
    "org": "Wattpad",
    "posted": "2026-09-11T12:00:00+00:00",
    "source": "Himalayas",
@@ -469,6 +489,10 @@
   "freelance video producer|filmless": {
    "first_seen": "2026-09-30T12:00:00+00:00",
    "posted": "2026-09-22T12:00:00+00:00"
+  },
+  "full time video editor|awe inspired": {
+   "first_seen": "2026-12-23T12:00:00+00:00",
+   "posted": "2026-12-22T12:00:00+00:00"
   },
   "graphic designer and video editor|bluetuskr": {
    "first_seen": "2026-10-14T12:00:00+00:00",

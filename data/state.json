@@ -1,6 +1,16 @@
 {
  "items": [
   {
+   "location": "Remote (EMEA, LATAM, Canada, USA)",
+   "mission": false,
+   "org": "Consensys",
+   "posted": "2026-12-24T12:00:00+00:00",
+   "source": "Jobicy",
+   "title": "Visual and Motion Designer",
+   "url": "https://jobicy.com/jobs/171036-visual-and-motion-designer",
+   "where": "Remote (US)"
+  },
+  {
    "location": "Remote (Anywhere)",
    "mission": false,
    "org": "Awe Inspired",
@@ -191,26 +201,6 @@
    "where": "NYC"
   },
   {
-   "location": "New York, New York, United States",
-   "mission": false,
-   "org": "Business Insider",
-   "posted": "2026-11-24T12:00:00-05:00",
-   "source": "Greenhouse",
-   "title": "Audience Manager, Video",
-   "url": "https://www.businessinsider.com/work-at-business-insider?gh_jid=6261568004",
-   "where": "NYC"
-  },
-  {
-   "location": "Remote (United States + 2 other countries)",
-   "mission": false,
-   "org": "Kirin",
-   "posted": "2026-11-24T12:00:00+00:00",
-   "source": "Himalayas",
-   "title": "\u6d88\u8d39\u786c\u4ef6 CG \u52a8\u6001\u8bbe\u8ba1\u5e08 / CG Motion Designer \u2013 Consumer Hardware",
-   "url": "https://himalayas.app/companies/kirin/jobs/cg-cg-motion-designer-consumer-hardware?utm_source=api",
-   "where": "Remote (US)"
-  },
-  {
    "location": "Remote (Anywhere in the World)",
    "mission": false,
    "org": "Pinterest",
@@ -218,16 +208,6 @@
    "source": "We Work Remotely",
    "title": "Staff Motion Designer, Design Innovation",
    "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-motion-designer-design-innovation?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
-   "where": "Remote (US)"
-  },
-  {
-   "location": "Remote (United States)",
-   "mission": false,
-   "org": "Wolf Games",
-   "posted": "2026-10-25T12:00:00+00:00",
-   "source": "Himalayas",
-   "title": "Senior Video Editor & AI Motion Designer",
-   "url": "https://himalayas.app/companies/wolf-games/jobs/senior-video-editor-ai-motion-designer?utm_source=api",
    "where": "Remote (US)"
   },
   {
@@ -971,6 +951,10 @@
   "videographer|trulieve": {
    "first_seen": "2026-10-23T12:00:00+00:00",
    "posted": "2026-10-23T12:00:00+00:00"
+  },
+  "visual and motion designer|consensys": {
+   "first_seen": "2026-12-24T12:00:00+00:00",
+   "posted": "2026-12-24T12:00:00+00:00"
   },
   "webtoon social media script writer video editor|wattpad": {
    "first_seen": "2026-10-01T12:00:00+00:00",

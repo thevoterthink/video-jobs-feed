@@ -1,6 +1,16 @@
 {
  "items": [
   {
+   "location": "Remote (Anywhere)",
+   "mission": false,
+   "org": "Awe Inspired",
+   "posted": "2026-12-22T12:00:00+00:00",
+   "source": "Remote OK",
+   "title": "Video Editor",
+   "url": "https://remoteOK.com/remote-jobs/remote-video-editor-awe-inspired-1139436",
+   "where": "Remote (US)"
+  },
+  {
    "location": "Remote (Anywhere in the World)",
    "mission": false,
    "org": "Awe Inspired",
@@ -218,6 +228,16 @@
    "source": "Himalayas",
    "title": "Senior Video Editor & AI Motion Designer",
    "url": "https://himalayas.app/companies/wolf-games/jobs/senior-video-editor-ai-motion-designer?utm_source=api",
+   "where": "Remote (US)"
+  },
+  {
+   "location": "Remote (United States)",
+   "mission": false,
+   "org": "Communitas International",
+   "posted": "2026-10-20T12:00:00+00:00",
+   "source": "Himalayas",
+   "title": "Videographer",
+   "url": "https://himalayas.app/companies/communitas-international/jobs/videographer?utm_source=api",
    "where": "Remote (US)"
   },
   {
@@ -815,6 +835,10 @@
   "video editor|autohdr": {
    "first_seen": "2026-10-02T12:00:00+00:00",
    "posted": "2026-10-02T12:00:00+00:00"
+  },
+  "video editor|awe inspired": {
+   "first_seen": "2026-12-24T12:00:00+00:00",
+   "posted": "2026-12-22T12:00:00+00:00"
   },
   "video editor|floowi": {
    "first_seen": "2026-10-08T12:00:00+00:00",

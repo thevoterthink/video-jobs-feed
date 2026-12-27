@@ -1,16 +1,6 @@
 {
  "items": [
   {
-   "location": "Remote (EMEA, LATAM, Canada, USA)",
-   "mission": false,
-   "org": "Consensys",
-   "posted": "2026-12-24T12:00:00+00:00",
-   "source": "Jobicy",
-   "title": "Visual and Motion Designer",
-   "url": "https://jobicy.com/jobs/171036-visual-and-motion-designer",
-   "where": "Remote (US)"
-  },
-  {
    "location": "Remote (Anywhere)",
    "mission": false,
    "org": "Awe Inspired",
@@ -28,16 +18,6 @@
    "source": "We Work Remotely",
    "title": "Full-Time Video Editor (Remote, Overseas)",
    "url": "https://weworkremotely.com/remote-jobs/awe-inspired-full-time-video-editor-remote-overseas?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
-   "where": "Remote (US)"
-  },
-  {
-   "location": "Remote (USA)",
-   "mission": false,
-   "org": "Intro",
-   "posted": "2026-12-20T12:00:00+00:00",
-   "source": "Jobicy",
-   "title": "Video Editor, Social Media (Contract)",
-   "url": "https://jobicy.com/jobs/170187-video-editor-social-media-contract",
    "where": "Remote (US)"
   },
   {
@@ -181,6 +161,16 @@
    "where": "NYC"
   },
   {
+   "location": "Remote (USA)",
+   "mission": false,
+   "org": "HUSH",
+   "posted": "2026-11-18T12:00:00+00:00",
+   "source": "Jobicy",
+   "title": "Freelance Motion Designer",
+   "url": "https://jobicy.com/jobs/172129-freelance-motion-designer",
+   "where": "Remote (US)"
+  },
+  {
    "location": "Remote (Anywhere in the World)",
    "mission": false,
    "org": "Pinterest",
@@ -278,16 +268,6 @@
    "source": "Himalayas",
    "title": "MKTG312: Video Editor",
    "url": "https://himalayas.app/companies/jerseystem/jobs/mktg312-video-editor?utm_source=api",
-   "where": "Remote (US)"
-  },
-  {
-   "location": "Remote (United States)",
-   "mission": false,
-   "org": "MEM",
-   "posted": "2026-09-28T12:00:00+00:00",
-   "source": "Himalayas",
-   "title": "Senior Multimedia Specialist",
-   "url": "https://himalayas.app/companies/mem-ins/jobs/senior-multimedia-specialist?utm_source=api",
    "where": "Remote (US)"
   },
   {

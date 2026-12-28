@@ -1,6 +1,16 @@
 {
  "items": [
   {
+   "location": "Remote, United States",
+   "mission": true,
+   "org": "ProPublica",
+   "posted": "2026-12-28T12:00:00-05:00",
+   "source": "Greenhouse",
+   "title": "Social Video Producer, Podcast, Temporary",
+   "url": "https://job-boards.greenhouse.io/propublica/jobs/4737536006",
+   "where": "Remote (US)"
+  },
+  {
    "location": "Remote (Anywhere)",
    "mission": false,
    "org": "Awe Inspired",
@@ -161,16 +171,6 @@
    "where": "NYC"
   },
   {
-   "location": "Remote (USA)",
-   "mission": false,
-   "org": "HUSH",
-   "posted": "2026-11-18T12:00:00+00:00",
-   "source": "Jobicy",
-   "title": "Freelance Motion Designer",
-   "url": "https://jobicy.com/jobs/172129-freelance-motion-designer",
-   "where": "Remote (US)"
-  },
-  {
    "location": "Remote (Anywhere in the World)",
    "mission": false,
    "org": "Pinterest",
@@ -278,6 +278,16 @@
    "source": "Himalayas",
    "title": "Video Editor",
    "url": "https://himalayas.app/companies/more-perfect-union-action/jobs/video-editor?utm_source=api",
+   "where": "Remote (US)"
+  },
+  {
+   "location": "Remote (United States)",
+   "mission": false,
+   "org": "Info Resume Edge",
+   "posted": "2026-09-27T12:00:00+00:00",
+   "source": "Himalayas",
+   "title": "Staff Graphic Designer & Videographer | United States | Remote",
+   "url": "https://himalayas.app/companies/info-resume-edge/jobs/staff-graphic-designer-videographer-united-states-remote?utm_source=api",
    "where": "Remote (US)"
   },
   {
@@ -665,6 +675,10 @@
   "social video producer esquire|hearst": {
    "first_seen": "2026-12-16T12:00:00+00:00",
    "posted": "2026-12-16T12:00:00-05:00"
+  },
+  "social video producer podcast temporary|propublica": {
+   "first_seen": "2026-12-28T12:00:00+00:00",
+   "posted": "2026-12-28T12:00:00-05:00"
   },
   "social video specialist|gannett": {
    "first_seen": "2026-09-30T12:00:00+00:00",

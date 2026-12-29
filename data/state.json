@@ -1,6 +1,16 @@
 {
  "items": [
   {
+   "location": "Remote - US",
+   "mission": false,
+   "org": "Hearst",
+   "posted": "2026-12-29T12:00:00-05:00",
+   "source": "Greenhouse",
+   "title": "Temporary Video Editor, Delish",
+   "url": "https://job-boards.greenhouse.io/hearst/jobs/4556217009",
+   "where": "Remote (US)"
+  },
+  {
    "location": "Remote, United States",
    "mission": true,
    "org": "ProPublica",
@@ -109,6 +119,16 @@
    "title": "Booking Producer, Semafor Video",
    "url": "https://job-boards.greenhouse.io/semafor/jobs/4762565005",
    "where": "NYC"
+  },
+  {
+   "location": "Remote (anywhere)",
+   "mission": false,
+   "org": "micro1",
+   "posted": "2026-12-10T12:00:00+00:00",
+   "source": "Himalayas",
+   "title": "Video Editor",
+   "url": "https://himalayas.app/companies/micro1/jobs/video-editor-2383664442?utm_source=api",
+   "where": "Remote (US)"
   },
   {
    "location": "New York, NY, United States",
@@ -324,10 +344,6 @@
    "first_seen": "2026-12-10T12:00:00+00:00",
    "posted": "2026-12-07T12:00:00+00:00"
   },
-  "ai social video producer|shade room": {
-   "first_seen": "2026-09-30T12:00:00+00:00",
-   "posted": "2026-09-27T12:00:00+00:00"
-  },
   "ai video editor|content mindset": {
    "first_seen": "2026-11-16T12:00:00+00:00",
    "posted": "2026-11-15T12:00:00+00:00"
@@ -388,10 +404,6 @@
    "first_seen": "2026-12-20T12:00:00+00:00",
    "posted": null
   },
-  "communications broadcast and multimedia production manager|queensborough community college": {
-   "first_seen": "2026-09-30T12:00:00+00:00",
-   "posted": "2026-09-23T12:00:00+00:00"
-  },
   "communications broadcast multimedia production coordinator aheo oiacer|cuny": {
    "first_seen": "2026-11-13T12:00:00+00:00",
    "posted": null
@@ -432,10 +444,6 @@
    "first_seen": "2026-12-20T12:00:00+00:00",
    "posted": "2026-12-20T12:00:00+00:00"
   },
-  "director video production|planned parenthood": {
-   "first_seen": "2026-09-30T12:00:00+00:00",
-   "posted": "2026-09-23T12:00:00+00:00"
-  },
   "dtc video editor 1|zabota": {
    "first_seen": "2026-10-12T12:00:00+00:00",
    "posted": "2026-10-12T12:00:00+00:00"
@@ -456,10 +464,6 @@
    "first_seen": "2026-11-11T12:00:00+00:00",
    "posted": "2026-10-18T12:00:00+00:00"
   },
-  "freelance video producer|filmless": {
-   "first_seen": "2026-09-30T12:00:00+00:00",
-   "posted": "2026-09-22T12:00:00+00:00"
-  },
   "full time video editor|awe inspired": {
    "first_seen": "2026-12-23T12:00:00+00:00",
    "posted": "2026-12-22T12:00:00+00:00"
@@ -467,10 +471,6 @@
   "graphic designer and video editor|bluetuskr": {
    "first_seen": "2026-10-14T12:00:00+00:00",
    "posted": "2026-10-13T12:00:00+00:00"
-  },
-  "lead assistant video editor|block by block creative": {
-   "first_seen": "2026-09-30T12:00:00+00:00",
-   "posted": "2026-09-17T12:00:00+00:00"
   },
   "long form video editor rundown|electrify video partners": {
    "first_seen": "2026-10-07T12:00:00+00:00",
@@ -488,10 +488,6 @@
    "first_seen": "2026-10-08T12:00:00+00:00",
    "posted": "2026-10-08T12:00:00+00:00"
   },
-  "motion designer|active theory": {
-   "first_seen": "2026-09-30T12:00:00+00:00",
-   "posted": "2026-09-20T12:00:00+00:00"
-  },
   "motion designer|benrey": {
    "first_seen": "2026-10-02T12:00:00+00:00",
    "posted": "2026-10-02T12:00:00+00:00"
@@ -508,10 +504,6 @@
    "first_seen": "2026-10-31T12:00:00+00:00",
    "posted": "2026-10-31T12:00:00+00:00"
   },
-  "multimedia content specialist|easy outsource": {
-   "first_seen": "2026-09-30T12:00:00+00:00",
-   "posted": "2026-09-21T12:00:00+00:00"
-  },
   "multimedia producer|columbia law school": {
    "first_seen": "2026-12-01T12:00:00+00:00",
    "posted": "2026-11-30T12:00:00+00:00"
@@ -527,10 +519,6 @@
   "multimedia production and content creation consultant remote united states n|center for civilians in conflict": {
    "first_seen": "2026-10-23T12:00:00+00:00",
    "posted": "2026-10-23T12:00:00+00:00"
-  },
-  "multimedia specialist|aptive": {
-   "first_seen": "2026-09-30T12:00:00+00:00",
-   "posted": "2026-09-27T12:00:00+00:00"
   },
   "multimedia specialist|general dynamics information technology": {
    "first_seen": "2026-10-01T12:00:00+00:00",
@@ -568,10 +556,6 @@
    "first_seen": "2026-11-14T12:00:00+00:00",
    "posted": "2026-11-13T12:00:00-05:00"
   },
-  "remote full time videographer boston|brafton": {
-   "first_seen": "2026-09-30T12:00:00+00:00",
-   "posted": "2026-09-25T12:00:00+00:00"
-  },
   "remote video editor|flare energy services": {
    "first_seen": "2026-10-25T12:00:00+00:00",
    "posted": "2026-10-25T12:00:00+00:00"
@@ -604,10 +588,6 @@
    "first_seen": "2026-11-28T12:00:00+00:00",
    "posted": "2026-11-28T12:00:00+00:00"
   },
-  "senior multimedia specialist|mem": {
-   "first_seen": "2026-09-30T12:00:00+00:00",
-   "posted": "2026-09-28T12:00:00+00:00"
-  },
   "senior technical training specialist|general dynamics information technology": {
    "first_seen": "2026-10-14T12:00:00+00:00",
    "posted": "2026-10-14T12:00:00+00:00"
@@ -623,14 +603,6 @@
   "senior video producer pivot|vox media": {
    "first_seen": "2026-11-16T12:00:00+00:00",
    "posted": "2026-11-16T12:00:00-05:00"
-  },
-  "senior video producer|intapp": {
-   "first_seen": "2026-09-30T12:00:00+00:00",
-   "posted": "2026-08-31T12:00:00+00:00"
-  },
-  "senior video producer|liquid death": {
-   "first_seen": "2026-09-30T12:00:00+00:00",
-   "posted": "2026-09-25T12:00:00+00:00"
   },
   "social media and video producer town and country|hearst": {
    "first_seen": "2026-11-13T12:00:00+00:00",
@@ -660,10 +632,6 @@
    "first_seen": "2026-11-10T12:00:00+00:00",
    "posted": "2026-11-06T12:00:00+00:00"
   },
-  "social video producer and editor|apex for youth": {
-   "first_seen": "2026-09-30T12:00:00+00:00",
-   "posted": "2026-09-24T12:00:00+00:00"
-  },
   "social video producer editor good housekeeping|hearst": {
    "first_seen": "2026-12-10T12:00:00+00:00",
    "posted": "2026-12-09T12:00:00-05:00"
@@ -679,10 +647,6 @@
   "social video producer podcast temporary|propublica": {
    "first_seen": "2026-12-28T12:00:00+00:00",
    "posted": "2026-12-28T12:00:00-05:00"
-  },
-  "social video specialist|gannett": {
-   "first_seen": "2026-09-30T12:00:00+00:00",
-   "posted": "2026-09-20T12:00:00+00:00"
   },
   "social video specialist|usa today": {
    "first_seen": "2026-11-03T12:00:00+00:00",
@@ -704,6 +668,10 @@
    "first_seen": "2026-11-13T12:00:00+00:00",
    "posted": "2026-10-27T12:00:00-04:00"
   },
+  "temporary video editor delish|hearst": {
+   "first_seen": "2026-12-29T12:00:00+00:00",
+   "posted": "2026-12-29T12:00:00-05:00"
+  },
   "temporary video editor men s health and women s health|hearst": {
    "first_seen": "2026-11-13T12:00:00+00:00",
    "posted": "2026-10-27T12:00:00-04:00"
@@ -719,14 +687,6 @@
   "vertical video producer|more perfect union action": {
    "first_seen": "2026-11-14T12:00:00+00:00",
    "posted": "2026-11-14T12:00:00+00:00"
-  },
-  "vertical video supervising producer|more perfect union action": {
-   "first_seen": "2026-09-30T12:00:00+00:00",
-   "posted": "2026-09-06T12:00:00+00:00"
-  },
-  "video and content producer|permitflow": {
-   "first_seen": "2026-09-30T12:00:00+00:00",
-   "posted": "2026-09-03T12:00:00+00:00"
   },
   "video and social media manager cosmopolitan and seventeen|hearst": {
    "first_seen": "2026-11-13T12:00:00+00:00",
@@ -747,10 +707,6 @@
   "video content producer|hindu american foundation": {
    "first_seen": "2026-09-30T12:00:00+00:00",
    "posted": "2026-09-23T12:00:00+00:00"
-  },
-  "video content producer|traceair technologies": {
-   "first_seen": "2026-09-30T12:00:00+00:00",
-   "posted": "2026-09-13T12:00:00+00:00"
   },
   "video content producer|zillow group": {
    "first_seen": "2026-10-11T12:00:00+00:00",
@@ -820,11 +776,11 @@
    "first_seen": "2026-10-01T12:00:00+00:00",
    "posted": "2026-09-16T12:00:00+00:00"
   },
-  "video editor|more perfect union action": {
-   "first_seen": "2026-09-30T12:00:00+00:00",
-   "posted": "2026-09-27T12:00:00+00:00"
+  "video editor|micro1": {
+   "first_seen": "2026-12-29T12:00:00+00:00",
+   "posted": "2026-12-10T12:00:00+00:00"
   },
-  "video editor|my amazon guy": {
+  "video editor|more perfect union action": {
    "first_seen": "2026-09-30T12:00:00+00:00",
    "posted": "2026-09-27T12:00:00+00:00"
   },
@@ -832,17 +788,9 @@
    "first_seen": "2026-12-08T12:00:00+00:00",
    "posted": "2026-12-05T12:00:00+00:00"
   },
-  "video editor|sortitt": {
-   "first_seen": "2026-09-30T12:00:00+00:00",
-   "posted": "2026-09-28T12:00:00+00:00"
-  },
   "video editor|vicharanashala": {
    "first_seen": "2026-10-22T12:00:00+00:00",
    "posted": "2026-10-19T12:00:00+00:00"
-  },
-  "video editor|wow remote teams": {
-   "first_seen": "2026-09-30T12:00:00+00:00",
-   "posted": "2026-09-22T12:00:00+00:00"
   },
   "video multimedia producer|artemis arc": {
    "first_seen": "2026-11-12T12:00:00+00:00",
@@ -863,10 +811,6 @@
   "video producer meaww news mcgill|meaww": {
    "first_seen": "2026-10-20T12:00:00+00:00",
    "posted": "2026-10-20T12:00:00+00:00"
-  },
-  "video producer on with kara swisher|vox media": {
-   "first_seen": "2026-09-30T12:00:00+00:00",
-   "posted": "2026-09-04T12:00:00+00:00"
   },
   "video producer tdn|meaww": {
    "first_seen": "2026-10-20T12:00:00+00:00",
@@ -892,14 +836,6 @@
    "first_seen": "2026-11-14T12:00:00+00:00",
    "posted": "2026-11-14T12:00:00+00:00"
   },
-  "video production manager|new york university": {
-   "first_seen": "2026-09-30T12:00:00+00:00",
-   "posted": "2026-09-29T12:00:00+00:00"
-  },
-  "video project coordinator|icrossing": {
-   "first_seen": "2026-09-30T12:00:00+00:00",
-   "posted": "2026-09-13T12:00:00+00:00"
-  },
   "video script writer|datadog": {
    "first_seen": "2026-11-13T12:00:00+00:00",
    "posted": "2026-11-02T12:00:00-05:00"
@@ -916,10 +852,6 @@
    "first_seen": "2026-10-19T12:00:00+00:00",
    "posted": "2026-10-19T12:00:00+00:00"
   },
-  "videographer video editor|ck funded": {
-   "first_seen": "2026-09-30T12:00:00+00:00",
-   "posted": "2026-09-21T12:00:00+00:00"
-  },
   "videographers content creators and filmmakers needed to help train ai models|lifted": {
    "first_seen": "2026-11-21T12:00:00+00:00",
    "posted": "2026-11-21T12:00:00+00:00"
@@ -927,10 +859,6 @@
   "videographer|communitas international": {
    "first_seen": "2026-10-20T12:00:00+00:00",
    "posted": "2026-10-20T12:00:00+00:00"
-  },
-  "videographer|get engaged": {
-   "first_seen": "2026-09-30T12:00:00+00:00",
-   "posted": "2026-09-20T12:00:00+00:00"
   },
   "videographer|trulieve": {
    "first_seen": "2026-10-23T12:00:00+00:00",

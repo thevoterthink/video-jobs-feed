@@ -171,16 +171,6 @@
    "where": "Remote (US)"
   },
   {
-   "location": "New York, NY",
-   "mission": false,
-   "org": "Columbia University",
-   "posted": "2026-12-01T12:00:00+00:00",
-   "source": "HigherEdJobs",
-   "title": "Multimedia Producer",
-   "url": "https://www.higheredjobs.com/details.cfm?JobCode=179629317",
-   "where": "NYC"
-  },
-  {
    "location": "Remote (Anywhere in the World)",
    "mission": false,
    "org": "Pinterest",
@@ -464,10 +454,6 @@
    "first_seen": "2026-10-08T12:00:00+00:00",
    "posted": "2026-10-08T12:00:00+00:00"
   },
-  "motion designer|benrey": {
-   "first_seen": "2026-10-02T12:00:00+00:00",
-   "posted": "2026-10-02T12:00:00+00:00"
-  },
   "motion designer|garden3d": {
    "first_seen": "2026-12-20T12:00:00+00:00",
    "posted": "2026-12-20T12:00:00+00:00"
@@ -579,10 +565,6 @@
   "social media and video producer town and country|hearst": {
    "first_seen": "2026-11-13T12:00:00+00:00",
    "posted": "2026-10-26T12:00:00-04:00"
-  },
-  "social media content creator and video editor|conexwest": {
-   "first_seen": "2026-10-02T12:00:00+00:00",
-   "posted": "2026-10-02T12:00:00+00:00"
   },
   "social media content creator|tenengroup": {
    "first_seen": "2026-12-10T12:00:00+00:00",
@@ -724,10 +706,6 @@
    "first_seen": "2026-12-20T12:00:00+00:00",
    "posted": "2026-12-20T12:00:00+00:00"
   },
-  "video editor|autohdr": {
-   "first_seen": "2026-10-02T12:00:00+00:00",
-   "posted": "2026-10-02T12:00:00+00:00"
-  },
   "video editor|awe inspired": {
    "first_seen": "2026-12-24T12:00:00+00:00",
    "posted": "2026-12-22T12:00:00+00:00"
@@ -787,10 +765,6 @@
   "video producer|coinpoker": {
    "first_seen": "2026-10-15T12:00:00+00:00",
    "posted": "2026-10-14T12:00:00+00:00"
-  },
-  "video producer|engine systems": {
-   "first_seen": "2026-10-02T12:00:00+00:00",
-   "posted": "2026-10-02T12:00:00+00:00"
   },
   "video producer|gannett": {
    "first_seen": "2026-11-14T12:00:00+00:00",
